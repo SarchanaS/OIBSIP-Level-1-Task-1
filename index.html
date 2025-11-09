@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <h1>CasaLuxe Interiors </h1>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+.nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10; /* sits above background */
+    background: rgba(255, 255, 255, 0.2); /* transparent white */
+    backdrop-filter: blur(10px); /* glass effect */
+    padding: 20px 0;
+    transition: background 0.3s ease;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a {
+  color: #fff; /* white text over hero */
+  font-weight: 500;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #f5d7a1; /* soft gold hover */
+}
+
+.nav .btn {
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  border-radius: 20px;
+}
+.hero__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px; /* ✅ adds space left and right */
+  z-index: 2;
+  position: relative;
+}
+
+.hero__text {
+  max-width: 600px;
+  color: #fff;
+}
+
+
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+    }
+    :root{
+      --accent:#b88f6f; /* warm gold */
+      --muted:#6b6b6b;
+      --bg: #faf9f7;
+      --card-bg: rgba(255,255,255,0.8);
+      --radius:18px;
+      --max-w:1200px;
+    }
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing:border-box;
+    }
+    body{
+      margin:0;
+      font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    /* Container */
+    .container{max-width:1200px;margin:0 auto;padding:0 80px}
+     section {
+  padding: 100px 0; /* space above and below each section */
+}
+
+.section-header {
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.section-header p {
+  color: #555;
+  font-size: 16px;
+}
+    /* NAV */n
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:22px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#fff,#f7f4f2);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:'Playfair Display';color:var(--accent);box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+    .nav a{color:#333;text-decoration:none;margin-left:18px;font-weight:600}
+    .nav .actions{display:flex;align-items:center}
+    .btn{padding:10px 16px;border-radius:12px;border:1px solid transparent;background:var(--accent);color:white;font-weight:600;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(0,0,0,0.06);color:#222}
+
+    /* HERO */
+    .hero {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+   
+       /* Optional: remove the shadow if you want a clean edge */
+}
+    .hero__bg{
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background-image:url('int.png');
+      background-size:cover;background-position:center;
+      background-repeat: no-repeat;
+      z-index: -1;filter:saturate(0.9) contrast(1.02) brightness(1.03);
+    }
+    /* soft light layer to make it a light background image */
+    .hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.65));}
+    .hero__content{position:relative;z-index:2;padding:48px;display:flex;gap:40px;align-items:center;width:100%}
+
+    .hero__text{flex:1;max-width:660px}
+    h1{font-family:'Playfair Display';font-size:42px;margin:0 0 12px;color:#1b1b1b}
+    p.lead{margin:0 0 20px;color:var(--muted);font-size:18px}
+
+    .hero__card{width:420px;background:var(--card-bg);border-radius:14px;padding:20px;box-shadow:0 8px 30px rgba(20,20,20,0.05)}
+    .card-row{display:flex;gap:12px;margin-bottom:12px;align-items:center}
+    .mini{width:72px;height:72px;border-radius:10px;background:linear-gradient(135deg,#fff,#f0efe9);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-family:'Playfair Display'}
+    .meta{font-size:14px;color:#333}
+    .meta small{display:block;color:var(--muted);font-weight:500}
+
+    /* SERVICES */
+    .section{padding:20px 80px;}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card-service{background:#FAEBD7;border-radius:15px;padding:22px;box-shadow:0 8px 20px rgba(20,20,20,0.04);min-height:150px}
+    .card-service h3{margin:8px 0 6px;font-size:18px}
+    .card-service p{margin:0;color:var(--muted);font-size:14px}
+
+    /* PORTFOLIO */
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .project{border-radius:12px;height:160px;background-size:cover;background-position:center;box-shadow:0 6px 20px rgba(15,15,15,0.06);position:relative;overflow:hidden}
+    .project .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.0),rgba(0,0,0,0.25));display:flex;align-items:flex-end;padding:14px;color:white;font-weight:600}
+
+    /* CONTACT */
+    form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    input,textarea{padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.08);font-size:14px}
+    textarea{grid-column:1 / -1;min-height:120px}
+
+    footer{padding:22px 0;color:var(--muted);font-size:14px}
+.brand-name {
+  font-size: 2.8rem;      /* increase this for larger text (2rem = even bigger) */
+  font-weight: 700;
+  color: #2b2b2b;         /* elegant dark tone */
+  letter-spacing: 1px;    /* slight spacing for luxury feel */
+  font-family: "Playfair Display", serif; /* optional: stylish serif font */
+}
+
+.brand-tagline {
+  font-size: 0.9rem;
+  color: #7a7a7a;
+  margin-top: 2px;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  .logo {
+  background: #d8c3a5;   /* soft light brown */
+  color: white;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size:2rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+nav a {
+  text-decoration: none;
+  color: #2b2b2b;
+  margin: 0 14px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #a67c52;
+}
+
+}
+.icon {
+  width: 36px;
+  height: 36px;
+  color: #a67c52; /* your light brown accent */
+  margin-bottom: 12px;
+}
+
+
+    /* Responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .portfolio-grid{grid-template-columns:repeat(2,1fr)}
+      .hero__content{flex-direction:column;padding:28px}
+      .hero__card{width:100%}
+    }
+    @media (max-width:560px){
+      h1{font-size:32px}
+      .nav a{display:none}
+      .grid{grid-template-columns:1fr}
+      .portfolio-grid{grid-template-columns:1fr}
+      form{grid-template-columns:1fr}
+    }
+    @media (max-width: 768px) {
+  .hero__content {
+    flex-direction: column;
+    text-align: center;
+    padding: 0 20px; /* less padding for phones */
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px; /* less padding on smaller screens */
+  }
+  section {
+    padding: 60px 0;
+  }
+}
+h2 {
+  margin-bottom: 24px;
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px; /* less space on mobile */
+  }
+}
+.logo {
+  background: #d8c3a5;      /* soft light brown or beige background */
+  color: white;             /* text color */
+  border-radius: 50%;       /* makes it circular */
+  width: 70px;              /* increase for bigger logo (try 70–90px) */
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.8rem;        /* bigger CL text */
+  letter-spacing: 1px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15); /* optional elegant glow */
+}
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .center{text-align:center}
+  </style>
+</head>
+<script>
+  lucide.createIcons();
+</script>
+
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo">CL</div>
+        <div>
+          <h1>CasaLuxe Interiors</h1>
+          <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+          <div style="font-size:15px;color:var(--muted)">Personalized • Elegant • Sustainable</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <button class="btn" style="margin-left:14px">Book Consultation</button>
+      </div>
+    </div>
+  </nav>
+
+
+    <!-- HERO -->
+  <header class="hero" role="banner">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <div class="hero__text">
+          <h1 style="font-family:'Playfair Display';margin:0">Interiors that tell your story — curated, cozy, contemporary.</h1>
+          <p class="lead">We design functional and beautiful spaces for homes and boutiques. From concept to completion — thoughtful materials, sustainable choices, and tailored aesthetics.</p>
+          <div style="display:flex;gap:12px;align-items:center">
+            <button class="btn">Get a Quote</button>
+            <button class="btn ghost">View Portfolio</button>
+          </div>
+          <div style="margin-top:18px;color:var(--muted);font-size:14px">Trusted by homeowners & boutique owners across the city • 5-star reviews</div>
+        </div>
+
+        <aside class="hero__card" aria-label="Quick info">
+          <div class="card-row">
+            <div class="mini">01</div>
+            <div>
+              <div class="meta">Free 30-min consultation</div>
+              <small>Discuss vision, budget & timeline</small>
+            </div>
+          </div>
+
+          <div class="card-row">
+            <div class="mini">02</div>
+            <div>
+              <div class="meta">End-to-end project management</div>
+              <small>Design, procurement, and execution</small>
+            </div>
+          </div>
+
+          <div class="card-row" style="margin-top:6px">
+            <div style="font-weight:700;color:var(--muted);font-size:14px">Ready to start?</div>
+            <div style="margin-left:auto"><button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Us</button></div>
+          </div>
+        </aside>
+      </div>
+  </header>
+
+    <!-- SERVICES -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <section id="services" class="section">
+      <div class="container">
+         <div class="section-header">
+          <div style="display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:22px">
+          <div>
+          <h2 style="font-family:'Playfair Display';margin:0">Our Services</h2>
+          <div class="muted">Full-service interior design for residential & commercial spaces</div>
+          </div>
+         <div class="muted">Curated packages starting from ₹25,000</div>
+      </div>
+
+      <div class="grid">
+        <div class="card-service">
+          <i data-lucide="home" class="icon"></i>
+          <h3>Residential Design</h3>
+          <p>Living rooms, bedrooms, kitchens — functional layouts with timeless finishes.</p>
+        </div>
+        <div class="card-service">
+          <i data-lucide="building" class="icon"></i>
+          <h3>Commercial Spaces</h3>
+          <p>Retail, cafes and offices — design with brand and customer experience in mind.</p>
+        </div>
+        <div class="card-service">
+          <i data-lucide="home" class="icon"></i>
+          <h3>Styling & Staging</h3>
+          <p>Photography-ready styling for launches or property listings.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+      <div style="margin-bottom:18px"><h2 style="margin:0;font-family:'Playfair Display'">Selected Projects</h2><div class="muted">A snapshot of recent transformations</div></div>
+      <div class="portfolio-grid">
+        <div class="project" style="background-image:url('family.jpg')">
+          <div class="overlay">Cozy Family Room — 2024</div>
+        </div>
+        <div class="project" style="background-image:url('2025-modern-wooden-kitchen-design.webp')">
+          <div class="overlay">Modern Kitchen — 2023</div>
+        </div>
+        <div class="project" style="background-image:url('coffee-shop-design-1-1024x576.webp')">
+          <div class="overlay">Boutique Cafe — 2022</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div style="display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h2>Let's design your space</h2>
+          <div class="muted">Tell us about your project and we'll get back within 48 hours</div>
+
+          <div style="margin-top:18px;background:white;padding:16px;border-radius:12px;box-shadow:0 8px 30px rgba(20,20,20,0.04)">
+            <div style="font-weight:700">Office</div>
+            <div class="muted">Mumbai • By appointment</div>
+            <div style="margin-top:12px"><strong>Email:</strong> hello@casaluxe.in</div>
+            <div style="margin-top:6px"><strong>Phone:</strong> +91 98765 43210</div>
+          </div>
+        </div>
+
+        <div style="flex:1.2;min-width:320px">
+          <form onsubmit="handleSubmit(event)">
+            <input type="text" id="name" placeholder="Your name" required />
+            <input type="email" id="email" placeholder="Email address" required />
+            <input type="text" id="budget" placeholder="Estimated budget (optional)" />
+            <textarea id="message" placeholder="Tell us about your project..." required></textarea>
+            <div style="display:flex;gap:12px;align-items:center">
+              <button class="btn" type="submit">Send Message</button>
+              <div class="muted">We'll never share your info.</div>
+            </div>
+          </form>
+          <div id="sent" style="display:none;margin-top:12px;padding:12px;border-radius:10px;background:linear-gradient(90deg,#e8f7ee,#f7fbf9);color:#1b7a4b"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="center">
+      <div>© <strong>CasaLuxe Interiors</strong> — Designed with care. All rights reserved.</div>
+    </footer>
+
+  </div>
+
+<script>
+  function handleSubmit(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+    if(!name || !email || !message){alert('Please complete required fields');return}
+
+    // --- placeholder: wire this to your backend/email service ---
+    console.log({name,email,message});
+
+    const sent = document.getElementById('sent');
+    sent.style.display = 'block';
+    sent.innerText = 'Thanks, ' + name.split(' ')[0] + '! We received your message and will reply within 48 hours.';
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
